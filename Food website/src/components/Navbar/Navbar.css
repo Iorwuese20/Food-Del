@@ -1,0 +1,85 @@
+.navbar {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar .logo{
+  width: 110px;
+}
+.navbar-menu{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  color: #49557e;
+  font-size: 18px;
+}
+.navbar-right{
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-basis: 20%;
+}
+.navbar-right img {
+    width: 35px;
+    height: 35px;
+    padding: 15px 5%;
+    margin: 12px 15px;
+    border-radius: 50%;
+    align-items: center;
+    display: flex;
+    cursor: pointer;
+}
+.navbar-right-dot {
+    display: flex;
+    position: relative;
+    align-items: center;
+    gap: 32px;
+    padding: 15px 5%;
+    margin: 12px 15px;
+}
+
+.navbar-right-dot img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
+
+.navbar button{
+    background: transparent;
+    font-size: 16px;
+    color: #49557e;
+    border: 1px solid tomato;
+    padding: 10px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.navbar button:hover{
+    background-color:#fff4f2 ;
+}
+.navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid #49557e;
+}
+
+.navbar li{
+    cursor: pointer;
+}
+.navbar-search-icon{
+    position: relative;
+}
+.navbar-search-icon .dot{
+    position: absolute;
+    min-width: 10px;
+    min-height: 10px;
+    background-color: tomato;
+    border-radius: 15px;
+    top: -8px;
+    right: -8px;
+}
